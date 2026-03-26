@@ -1,0 +1,85 @@
+import React from "react";
+
+export default function HomePage() {
+  return (
+    <div className="min-h-screen bg-pink-50 text-gray-800 font-sans">
+      {/* Navbar */}
+      <nav className="flex justify-between items-center p-4 shadow-md bg-white">
+        <h1 className="text-2xl font-bold text-pink-400">JassLittleThings</h1>
+        <div className="space-x-4">
+          <a href="#" className="hover:text-pink-400">Home</a>
+          <a href="#categories" className="hover:text-pink-400">Categories</a>
+          <a href="#contact" className="hover:text-pink-400">Contact</a>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="text-center py-16 px-4">
+        <h2 className="text-4xl font-bold text-pink-500 mb-4">
+          Handmade Hampers & Cute Little Surprises 🎀
+        </h2>
+        <p className="text-lg text-gray-600 max-w-xl mx-auto">
+          From Kanjak to Birthdays, Anniversaries & Valentine’s — we create
+          adorable hampers filled with love 💖
+        </p>
+        <button className="mt-6 bg-pink-400 text-white px-6 py-2 rounded-full shadow-md hover:bg-pink-500">
+          Shop Now
+        </button>
+      </section>
+
+      {/* Categories */}
+      <section id="categories" className="py-12 px-6">
+        <h3 className="text-3xl font-bold text-center text-pink-500 mb-10">
+          Shop by Occasion 🎁
+        </h3>
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+          {[
+            "Kanjak Hampers",
+            "Birthday Hampers",
+            "Anniversary Hampers",
+            "Valentine Hampers",
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+            >
+              <div className="h-32 bg-pink-100 rounded-xl mb-4 flex items-center justify-center">
+                <span className="text-pink-400">Image Here</span>
+              </div>
+              <h4 className="text-lg font-semibold">{item}</h4>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Instagram Section */}
+      <section className="py-12 px-6 bg-pink-100 text-center">
+        <h3 className="text-2xl font-bold text-pink-500 mb-4">
+          Connect With Us 💕
+        </h3>
+        <p className="mb-4">Scan to visit our Instagram</p>
+        <div className="flex justify-center">
+          <div className="w-32 h-32 bg-white flex items-center justify-center rounded-xl shadow">
+            QR CODE HERE
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-12 px-6 text-center">
+        <h3 className="text-2xl font-bold text-pink-500 mb-4">About Us 🌸</h3>
+        <p className="max-w-2xl mx-auto text-gray-600">
+          JassLittleThings is all about creating aesthetic, handmade hampers
+          filled with love and happiness. Every product is carefully curated to
+          make your special moments even more special ✨
+        </p>
+      </section>
+
+      {/* Footer */}
+      <footer id="contact" className="bg-white py-6 text-center shadow-inner">
+        <p className="text-gray-500">© 2026 JassLittleThings | Made with 💖</p>
+        <p className="text-pink-400 mt-2">DM to Order on Instagram</p>
+      </footer>
+    </div>
+  );
+}
